@@ -25,12 +25,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/vgrichina/handsontable-column-filter.git"
+    "url": "git+https://github.com/witqq/handsontable-column-filter.git"
   },
   "bugs": {
-    "url": "https://github.com/vgrichina/handsontable-column-filter/issues"
+    "url": "https://github.com/witqq/handsontable-column-filter/issues"
   },
-  "homepage": "https://github.com/vgrichina/handsontable-column-filter#readme",
+  "homepage": "https://github.com/witqq/handsontable-column-filter#readme",
   "peerDependencies": {
     "handsontable": ">=6.0.0 <7.0.0"
   },
